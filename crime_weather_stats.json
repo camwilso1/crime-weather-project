@@ -1,0 +1,90 @@
+{
+    "crimes_per_day": [
+        {
+            "date": "2017-01-30",
+            "crime_count": 1
+        },
+        {
+            "date": "2017-03-07",
+            "crime_count": 1
+        },
+        {
+            "date": "2017-12-12",
+            "crime_count": 1
+        },
+        {
+            "date": "2017-12-19",
+            "crime_count": 1
+        },
+        {
+            "date": "2017-12-23",
+            "crime_count": 2
+        },
+        {
+            "date": "2018-04-07",
+            "crime_count": 1
+        },
+        {
+            "date": "2018-04-08",
+            "crime_count": 2
+        },
+        {
+            "date": "2018-04-09",
+            "crime_count": 1
+        },
+        {
+            "date": "2018-10-26",
+            "crime_count": 1
+        },
+        {
+            "date": "2018-10-27",
+            "crime_count": 3
+        },
+        {
+            "date": "2019-12-04",
+            "crime_count": 1
+        },
+        {
+            "date": "2020-05-26",
+            "crime_count": 1
+        },
+        {
+            "date": "2020-10-12",
+            "crime_count": 1
+        },
+        {
+            "date": "2024-04-12",
+            "crime_count": 1
+        },
+        {
+            "date": "2024-05-30",
+            "crime_count": 1
+        },
+        {
+            "date": "2025-10-05",
+            "crime_count": 1
+        },
+        {
+            "date": "2025-10-26",
+            "crime_count": 1
+        },
+        {
+            "date": "2025-11-18",
+            "crime_count": 1
+        },
+        {
+            "date": "2025-11-19",
+            "crime_count": 1
+        },
+        {
+            "date": "2025-11-28",
+            "crime_count": 1
+        },
+        {
+            "date": "2025-12-02",
+            "crime_count": 1
+        }
+    ],
+    "crimes_by_condition": [],
+    "crime_vs_temp": []
+}
